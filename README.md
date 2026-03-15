@@ -1,743 +1,203 @@
-<!-- markdownlint-disable first-line-h1 -->
-<!-- markdownlint-disable html -->
-<!-- markdownlint-disable no-duplicate-header -->
-
-<div align="center">
-  <img src="images/logo.svg" width="60%" alt="DeepSeek LLM" />
-</div>
-<hr>
-
-<div align="center">
-<h1>🚀 Janus-Series: Unified Multimodal Understanding and Generation Models</h1>
-
-</div>
-
 <div align="center">
 
-  <a href="https://www.deepseek.com/" target="_blank">
-    <img alt="Homepage" src="images/badge.svg" />
-  </a>
-  </a>
-  <a href="https://huggingface.co/deepseek-ai" target="_blank">
-    <img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-DeepSeek%20AI-ffc107?color=ffc107&logoColor=white" />
-  </a>
+<img src="./static/image/MiroFish_logo_compressed.jpeg" alt="MiroFish Logo" width="75%"/>
 
-</div>
+<a href="https://trendshift.io/repositories/16144" target="_blank"><img src="https://trendshift.io/api/badge/repositories/16144" alt="666ghj%2FMiroFish | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
+简洁通用的群体智能引擎，预测万物
+</br>
+<em>A Simple and Universal Swarm Intelligence Engine, Predicting Anything</em>
 
-<div align="center">
+<a href="https://www.shanda.com/" target="_blank"><img src="./static/image/shanda_logo.png" alt="666ghj%2MiroFish | Shanda" height="40"/></a>
 
-  <!-- <a href="https://discord.gg/Tc7c45Zzu5" target="_blank">
-    <img alt="Discord" src="https://img.shields.io/badge/Discord-DeepSeek%20AI-7289da?logo=discord&logoColor=white&color=7289da" />
-  </a> -->
-  <!-- <a href="images/qr.jpeg" target="_blank">
-    <img alt="Wechat" src="https://img.shields.io/badge/WeChat-DeepSeek%20AI-brightgreen?logo=wechat&logoColor=white" />
-  </a> -->
-  <!-- <a href="https://twitter.com/deepseek_ai" target="_blank">
-    <img alt="Twitter Follow" src="https://img.shields.io/badge/Twitter-deepseek_ai-white?logo=x&logoColor=white" />
-  </a> -->
+[![GitHub Stars](https://img.shields.io/github/stars/666ghj/MiroFish?style=flat-square&color=DAA520)](https://github.com/666ghj/MiroFish/stargazers)
+[![GitHub Watchers](https://img.shields.io/github/watchers/666ghj/MiroFish?style=flat-square)](https://github.com/666ghj/MiroFish/watchers)
+[![GitHub Forks](https://img.shields.io/github/forks/666ghj/MiroFish?style=flat-square)](https://github.com/666ghj/MiroFish/network)
+[![Docker](https://img.shields.io/badge/Docker-Build-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/666ghj/MiroFish)
+
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/channels/1469200078932545606/1469201282077163739)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/mirofish_ai)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/mirofish_ai/)
+
+[English](./README-EN.md) | [中文文档](./README.md)
 
 </div>
 
-<div align="center">
+## ⚡ 项目概述
 
-  <a href="LICENSE-CODE">
-    <img alt="Code License" src="https://img.shields.io/badge/Code_License-MIT-f5de53?&color=f5de53">
-  </a>
-  <a href="LICENSE-MODEL">
-    <img alt="Model License" src="https://img.shields.io/badge/Model_License-Model_Agreement-f5de53?&color=f5de53">
-  </a>
-</div>
+**MiroFish** 是一款基于多智能体技术的新一代 AI 预测引擎。通过提取现实世界的种子信息（如突发新闻、政策草案、金融信号），自动构建出高保真的平行数字世界。在此空间内，成千上万个具备独立人格、长期记忆与行为逻辑的智能体进行自由交互与社会演化。你可透过「上帝视角」动态注入变量，精准推演未来走向——**让未来在数字沙盘中预演，助决策在百战模拟后胜出**。
 
+> 你只需：上传种子材料（数据分析报告或者有趣的小说故事），并用自然语言描述预测需求</br>
+> MiroFish 将返回：一份详尽的预测报告，以及一个可深度交互的高保真数字世界
 
-<p align="center">
-  <a href="#2-model-download"><b>📥 Model Download</b></a> |
-  <a href="#3-quick-start"><b>⚡ Quick Start</b></a> |
-  <a href="#4-license"><b>📜 License</b></a> |
-  <a href="#5-citation"><b>📖 Citation</b></a> <br>
-  <!-- 📄 Paper Link (<a href="https://arxiv.org/abs/2410.13848"><b>Janus</b></a>, <a href="https://arxiv.org/abs/2410.13848"><b>JanusFlow</b></a>) | -->
-  🤗 Online Demo (<a href="https://huggingface.co/spaces/deepseek-ai/Janus-Pro-7B"><b>Janus-Pro-7B</b></a>, <a href="https://huggingface.co/spaces/deepseek-ai/Janus-1.3B"><b>Janus</b></a>, <a href="https://huggingface.co/spaces/deepseek-ai/JanusFlow-1.3B"><b>JanusFlow</b></a>)
-</p>
+### 我们的愿景
 
+MiroFish 致力于打造映射现实的群体智能镜像，通过捕捉个体互动引发的群体涌现，突破传统预测的局限：
 
-## News
+- **于宏观**：我们是决策者的预演实验室，让政策与公关在零风险中试错
+- **于微观**：我们是个人用户的创意沙盘，无论是推演小说结局还是探索脑洞，皆可有趣、好玩、触手可及
 
-**2025.01.27**: Janus-Pro is released, an advanced version of Janus, improving both multimodal understanding and visual generation significantly. See [paper](./janus_pro_tech_report.pdf)
+从严肃预测到趣味仿真，我们让每一个如果都能看见结果，让预测万物成为可能。
 
-**2024.11.13**: JanusFlow is released, a new unified model with rectified flow for image generation. See [paper](https://arxiv.org/abs/2411.07975), [demo](https://huggingface.co/spaces/deepseek-ai/JanusFlow-1.3B) and [usage](https://github.com/deepseek-ai/Janus?tab=readme-ov-file#janusflow).
+## 🌐 在线体验
 
-**2024.10.23**: Evaluation code for reproducing the multimodal understanding results from the paper has been added to VLMEvalKit. Please refer to [this link]( https://github.com/open-compass/VLMEvalKit/pull/541).
+欢迎访问在线 Demo 演示环境，体验我们为你准备的一次关于热点舆情事件的推演预测：[mirofish-live-demo](https://666ghj.github.io/mirofish-demo/)
 
-**2024.10.20**: (1) Fix a bug in [tokenizer_config.json](https://huggingface.co/deepseek-ai/Janus-1.3B/blob/main/tokenizer_config.json). The previous version caused classifier-free guidance to not function properly, resulting in relatively poor visual generation quality. (2) Release Gradio demo ([online demo](https://huggingface.co/spaces/deepseek-ai/Janus-1.3B) and  [local](#gradio-demo)).
-
-
-## 1. Introduction
-
-<a href="./janus_pro_tech_report.pdf"><b>Janus-Pro: Unified Multimodal Understanding and
-Generation with Data and Model Scaling</b></a>
-
-**Janus-Pro** is an advanced version of the previous work Janus. Specifically, Janus-Pro incorporates (1) an optimized training strategy, (2) expanded training data, and (3) scaling to larger model size. With these improvements, Janus-Pro achieves significant advancements in both multimodal understanding and text-to-image instruction-following capabilities, while also enhancing the stability of text-to-image generation.
+## 📸 系统截图
 
 <div align="center">
-<img alt="image" src="images/teaser_januspro.png" style="width:90%;">
+<table>
+<tr>
+<td><img src="./static/image/Screenshot/运行截图1.png" alt="截图1" width="100%"/></td>
+<td><img src="./static/image/Screenshot/运行截图2.png" alt="截图2" width="100%"/></td>
+</tr>
+<tr>
+<td><img src="./static/image/Screenshot/运行截图3.png" alt="截图3" width="100%"/></td>
+<td><img src="./static/image/Screenshot/运行截图4.png" alt="截图4" width="100%"/></td>
+</tr>
+<tr>
+<td><img src="./static/image/Screenshot/运行截图5.png" alt="截图5" width="100%"/></td>
+<td><img src="./static/image/Screenshot/运行截图6.png" alt="截图6" width="100%"/></td>
+</tr>
+</table>
 </div>
 
+## 🎬 演示视频
 
-<a href="https://arxiv.org/abs/2410.13848"><b>Janus: Decoupling Visual Encoding for Unified Multimodal Understanding and Generation</b></a>
-
-**Janus** is a novel autoregressive framework that unifies multimodal understanding and generation. It addresses the limitations of previous approaches by decoupling visual encoding into separate pathways, while still utilizing a single, unified transformer architecture for processing. The decoupling not only alleviates the conflict between the visual encoder’s roles in understanding and generation, but also enhances the framework’s flexibility. Janus surpasses previous unified model and matches or exceeds the performance of task-specific models. The simplicity, high flexibility, and effectiveness of Janus make it a strong candidate for next-generation unified multimodal models.
+### 1. 武汉大学舆情推演预测 + MiroFish项目讲解
 
 <div align="center">
-<img alt="image" src="images/teaser.png" style="width:90%;">
+<a href="https://www.bilibili.com/video/BV1VYBsBHEMY/" target="_blank"><img src="./static/image/武大模拟演示封面.png" alt="MiroFish Demo Video" width="75%"/></a>
+
+点击图片查看使用微舆BettaFish生成的《武大舆情报告》进行预测的完整演示视频
 </div>
 
-<a href="https://arxiv.org/abs/2411.07975"><b>JanusFlow: Harmonizing Autoregression and Rectified Flow for Unified Multimodal Understanding and Generation</b></a>
-
-**JanusFlow** introduces a minimalist architecture that integrates autoregressive language models with rectified flow, a state-of-the-art method in generative modeling. Our key finding demonstrates that rectified flow can be straightforwardly trained within the large language model framework, eliminating the need for complex architectural modifications. Extensive experiments show that JanusFlow achieves comparable or superior performance to specialized models in their respective domains, while significantly outperforming existing unified approaches across standard benchmarks. This work represents a step toward more efficient and versatile vision-language models.
+### 2. 《红楼梦》失传结局推演预测
 
 <div align="center">
-<img alt="image" src="images/teaser_janusflow.png" style="width:90%;">
+<a href="https://www.bilibili.com/video/BV1cPk3BBExq" target="_blank"><img src="./static/image/红楼梦模拟推演封面.jpg" alt="MiroFish Demo Video" width="75%"/></a>
+
+点击图片查看基于《红楼梦》前80回数十万字，MiroFish深度预测失传结局
 </div>
- 
 
-## 2. Model Download
+> **金融方向推演预测**、**时政要闻推演预测**等示例陆续更新中...
 
-We release Janus to the public to support a broader and more diverse range of research within both academic and commercial communities.
-Please note that the use of this model is subject to the terms outlined in [License section](#5-license). Commercial usage is
-permitted under these terms.
+## 🔄 工作流程
 
-### Huggingface
+1. **图谱构建**：现实种子提取 & 个体与群体记忆注入 & GraphRAG构建
+2. **环境搭建**：实体关系抽取 & 人设生成 & 环境配置Agent注入仿真参数
+3. **开始模拟**：双平台并行模拟 & 自动解析预测需求 & 动态更新时序记忆
+4. **报告生成**：ReportAgent拥有丰富的工具集与模拟后环境进行深度交互
+5. **深度互动**：与模拟世界中的任意一位进行对话 & 与ReportAgent进行对话
 
-| Model                 | Sequence Length | Download                                                                    |
-|-----------------------|-----------------|-----------------------------------------------------------------------------|
-| Janus-1.3B | 4096            | [🤗 Hugging Face](https://huggingface.co/deepseek-ai/Janus-1.3B) |
-| JanusFlow-1.3B | 4096        | [🤗 Hugging Face](https://huggingface.co/deepseek-ai/JanusFlow-1.3B) |
-| Janus-Pro-1B | 4096            | [🤗 Hugging Face](https://huggingface.co/deepseek-ai/Janus-Pro-1B) |
-| Janus-Pro-7B | 4096        | [🤗 Hugging Face](https://huggingface.co/deepseek-ai/Janus-Pro-7B) |
+## 🚀 快速开始
 
+### 一、源码部署（推荐）
 
+#### 前置要求
 
-## 3. Quick Start
-<details>
-<summary><h3>Janus-Pro</h3></summary>
+| 工具 | 版本要求 | 说明 | 安装检查 |
+|------|---------|------|---------|
+| **Node.js** | 18+ | 前端运行环境，包含 npm | `node -v` |
+| **Python** | ≥3.11, ≤3.12 | 后端运行环境 | `python --version` |
+| **uv** | 最新版 | Python 包管理器 | `uv --version` |
 
-### Installation
+#### 1. 配置环境变量
 
-On the basis of `Python >= 3.8` environment, install the necessary dependencies by running the following command:
+```bash
+# 复制示例配置文件
+cp .env.example .env
 
-```shell
-pip install -e .
+# 编辑 .env 文件，填入必要的 API 密钥
 ```
 
+**必需的环境变量：**
 
-### Simple Inference Example
+```env
+# LLM API配置（支持 OpenAI SDK 格式的任意 LLM API）
+# 推荐使用阿里百炼平台qwen-plus模型：https://bailian.console.aliyun.com/
+# 注意消耗较大，可先进行小于40轮的模拟尝试
+LLM_API_KEY=your_api_key
+LLM_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
+LLM_MODEL_NAME=qwen-plus
 
-#### Multimodal Understanding
-```python
-
-import torch
-from transformers import AutoModelForCausalLM
-from janus.models import MultiModalityCausalLM, VLChatProcessor
-from janus.utils.io import load_pil_images
-
-# specify the path to the model
-model_path = "deepseek-ai/Janus-Pro-7B"
-vl_chat_processor: VLChatProcessor = VLChatProcessor.from_pretrained(model_path)
-tokenizer = vl_chat_processor.tokenizer
-
-vl_gpt: MultiModalityCausalLM = AutoModelForCausalLM.from_pretrained(
-    model_path, trust_remote_code=True
-)
-vl_gpt = vl_gpt.to(torch.bfloat16).cuda().eval()
-
-conversation = [
-    {
-        "role": "<|User|>",
-        "content": f"<image_placeholder>\n{question}",
-        "images": [image],
-    },
-    {"role": "<|Assistant|>", "content": ""},
-]
-
-# load images and prepare for inputs
-pil_images = load_pil_images(conversation)
-prepare_inputs = vl_chat_processor(
-    conversations=conversation, images=pil_images, force_batchify=True
-).to(vl_gpt.device)
-
-# # run image encoder to get the image embeddings
-inputs_embeds = vl_gpt.prepare_inputs_embeds(**prepare_inputs)
-
-# # run the model to get the response
-outputs = vl_gpt.language_model.generate(
-    inputs_embeds=inputs_embeds,
-    attention_mask=prepare_inputs.attention_mask,
-    pad_token_id=tokenizer.eos_token_id,
-    bos_token_id=tokenizer.bos_token_id,
-    eos_token_id=tokenizer.eos_token_id,
-    max_new_tokens=512,
-    do_sample=False,
-    use_cache=True,
-)
-
-answer = tokenizer.decode(outputs[0].cpu().tolist(), skip_special_tokens=True)
-print(f"{prepare_inputs['sft_format'][0]}", answer)
-
+# Zep Cloud 配置
+# 每月免费额度即可支撑简单使用：https://app.getzep.com/
+ZEP_API_KEY=your_zep_api_key
 ```
 
-#### Text-to-Image Generation
-```python
-import os
-import PIL.Image
-import torch
-import numpy as np
-from transformers import AutoModelForCausalLM
-from janus.models import MultiModalityCausalLM, VLChatProcessor
+#### 2. 安装依赖
 
-
-# specify the path to the model
-model_path = "deepseek-ai/Janus-Pro-7B"
-vl_chat_processor: VLChatProcessor = VLChatProcessor.from_pretrained(model_path)
-tokenizer = vl_chat_processor.tokenizer
-
-vl_gpt: MultiModalityCausalLM = AutoModelForCausalLM.from_pretrained(
-    model_path, trust_remote_code=True
-)
-vl_gpt = vl_gpt.to(torch.bfloat16).cuda().eval()
-
-conversation = [
-    {
-        "role": "<|User|>",
-        "content": "A stunning princess from kabul in red, white traditional clothing, blue eyes, brown hair",
-    },
-    {"role": "<|Assistant|>", "content": ""},
-]
-
-sft_format = vl_chat_processor.apply_sft_template_for_multi_turn_prompts(
-    conversations=conversation,
-    sft_format=vl_chat_processor.sft_format,
-    system_prompt="",
-)
-prompt = sft_format + vl_chat_processor.image_start_tag
-
-
-@torch.inference_mode()
-def generate(
-    mmgpt: MultiModalityCausalLM,
-    vl_chat_processor: VLChatProcessor,
-    prompt: str,
-    temperature: float = 1,
-    parallel_size: int = 16,
-    cfg_weight: float = 5,
-    image_token_num_per_image: int = 576,
-    img_size: int = 384,
-    patch_size: int = 16,
-):
-    input_ids = vl_chat_processor.tokenizer.encode(prompt)
-    input_ids = torch.LongTensor(input_ids)
-
-    tokens = torch.zeros((parallel_size*2, len(input_ids)), dtype=torch.int).cuda()
-    for i in range(parallel_size*2):
-        tokens[i, :] = input_ids
-        if i % 2 != 0:
-            tokens[i, 1:-1] = vl_chat_processor.pad_id
-
-    inputs_embeds = mmgpt.language_model.get_input_embeddings()(tokens)
-
-    generated_tokens = torch.zeros((parallel_size, image_token_num_per_image), dtype=torch.int).cuda()
-
-    for i in range(image_token_num_per_image):
-        outputs = mmgpt.language_model.model(inputs_embeds=inputs_embeds, use_cache=True, past_key_values=outputs.past_key_values if i != 0 else None)
-        hidden_states = outputs.last_hidden_state
-        
-        logits = mmgpt.gen_head(hidden_states[:, -1, :])
-        logit_cond = logits[0::2, :]
-        logit_uncond = logits[1::2, :]
-        
-        logits = logit_uncond + cfg_weight * (logit_cond-logit_uncond)
-        probs = torch.softmax(logits / temperature, dim=-1)
-
-        next_token = torch.multinomial(probs, num_samples=1)
-        generated_tokens[:, i] = next_token.squeeze(dim=-1)
-
-        next_token = torch.cat([next_token.unsqueeze(dim=1), next_token.unsqueeze(dim=1)], dim=1).view(-1)
-        img_embeds = mmgpt.prepare_gen_img_embeds(next_token)
-        inputs_embeds = img_embeds.unsqueeze(dim=1)
-
-
-    dec = mmgpt.gen_vision_model.decode_code(generated_tokens.to(dtype=torch.int), shape=[parallel_size, 8, img_size//patch_size, img_size//patch_size])
-    dec = dec.to(torch.float32).cpu().numpy().transpose(0, 2, 3, 1)
-
-    dec = np.clip((dec + 1) / 2 * 255, 0, 255)
-
-    visual_img = np.zeros((parallel_size, img_size, img_size, 3), dtype=np.uint8)
-    visual_img[:, :, :] = dec
-
-    os.makedirs('generated_samples', exist_ok=True)
-    for i in range(parallel_size):
-        save_path = os.path.join('generated_samples', "img_{}.jpg".format(i))
-        PIL.Image.fromarray(visual_img[i]).save(save_path)
-
-
-generate(
-    vl_gpt,
-    vl_chat_processor,
-    prompt,
-)
+```bash
+# 一键安装所有依赖（根目录 + 前端 + 后端）
+npm run setup:all
 ```
 
-### Gradio Demo
-We have deployed online demo in [Huggingface](https://huggingface.co/spaces/deepseek-ai/Janus-Pro-7B).
+或者分步安装：
 
+```bash
+# 安装 Node 依赖（根目录 + 前端）
+npm run setup
 
-For the local gradio demo, you can run with the following command:
-
-```
-pip install -e .[gradio]
-
-python demo/app_januspro.py
+# 安装 Python 依赖（后端，自动创建虚拟环境）
+npm run setup:backend
 ```
 
-Have Fun!
+#### 3. 启动服务
 
-</details>
-
-
-
-<details>
-<summary><h3>Janus</h3></summary>
-
-### Installation
-
-On the basis of `Python >= 3.8` environment, install the necessary dependencies by running the following command:
-
-```shell
-pip install -e .
+```bash
+# 同时启动前后端（在项目根目录执行）
+npm run dev
 ```
 
+**服务地址：**
+- 前端：`http://localhost:3000`
+- 后端 API：`http://localhost:5001`
 
-### Simple Inference Example
+**单独启动：**
 
-#### Multimodal Understanding
-```python
-
-import torch
-from transformers import AutoModelForCausalLM
-from janus.models import MultiModalityCausalLM, VLChatProcessor
-from janus.utils.io import load_pil_images
-
-# specify the path to the model
-model_path = "deepseek-ai/Janus-1.3B"
-vl_chat_processor: VLChatProcessor = VLChatProcessor.from_pretrained(model_path)
-tokenizer = vl_chat_processor.tokenizer
-
-vl_gpt: MultiModalityCausalLM = AutoModelForCausalLM.from_pretrained(
-    model_path, trust_remote_code=True
-)
-vl_gpt = vl_gpt.to(torch.bfloat16).cuda().eval()
-
-conversation = [
-    {
-        "role": "User",
-        "content": "<image_placeholder>\nConvert the formula into latex code.",
-        "images": ["images/equation.png"],
-    },
-    {"role": "Assistant", "content": ""},
-]
-
-# load images and prepare for inputs
-pil_images = load_pil_images(conversation)
-prepare_inputs = vl_chat_processor(
-    conversations=conversation, images=pil_images, force_batchify=True
-).to(vl_gpt.device)
-
-# # run image encoder to get the image embeddings
-inputs_embeds = vl_gpt.prepare_inputs_embeds(**prepare_inputs)
-
-# # run the model to get the response
-outputs = vl_gpt.language_model.generate(
-    inputs_embeds=inputs_embeds,
-    attention_mask=prepare_inputs.attention_mask,
-    pad_token_id=tokenizer.eos_token_id,
-    bos_token_id=tokenizer.bos_token_id,
-    eos_token_id=tokenizer.eos_token_id,
-    max_new_tokens=512,
-    do_sample=False,
-    use_cache=True,
-)
-
-answer = tokenizer.decode(outputs[0].cpu().tolist(), skip_special_tokens=True)
-print(f"{prepare_inputs['sft_format'][0]}", answer)
-
+```bash
+npm run backend   # 仅启动后端
+npm run frontend  # 仅启动前端
 ```
 
-#### Text-to-Image Generation
-```python
-import os
-import PIL.Image
-import torch
-import numpy as np
-from transformers import AutoModelForCausalLM
-from janus.models import MultiModalityCausalLM, VLChatProcessor
+### 二、Docker 部署
 
+```bash
+# 1. 配置环境变量（同源码部署）
+cp .env.example .env
 
-# specify the path to the model
-model_path = "deepseek-ai/Janus-1.3B"
-vl_chat_processor: VLChatProcessor = VLChatProcessor.from_pretrained(model_path)
-tokenizer = vl_chat_processor.tokenizer
-
-vl_gpt: MultiModalityCausalLM = AutoModelForCausalLM.from_pretrained(
-    model_path, trust_remote_code=True
-)
-vl_gpt = vl_gpt.to(torch.bfloat16).cuda().eval()
-
-conversation = [
-    {
-        "role": "User",
-        "content": "A stunning princess from kabul in red, white traditional clothing, blue eyes, brown hair",
-    },
-    {"role": "Assistant", "content": ""},
-]
-
-sft_format = vl_chat_processor.apply_sft_template_for_multi_turn_prompts(
-    conversations=conversation,
-    sft_format=vl_chat_processor.sft_format,
-    system_prompt="",
-)
-prompt = sft_format + vl_chat_processor.image_start_tag
-
-
-@torch.inference_mode()
-def generate(
-    mmgpt: MultiModalityCausalLM,
-    vl_chat_processor: VLChatProcessor,
-    prompt: str,
-    temperature: float = 1,
-    parallel_size: int = 16,
-    cfg_weight: float = 5,
-    image_token_num_per_image: int = 576,
-    img_size: int = 384,
-    patch_size: int = 16,
-):
-    input_ids = vl_chat_processor.tokenizer.encode(prompt)
-    input_ids = torch.LongTensor(input_ids)
-
-    tokens = torch.zeros((parallel_size*2, len(input_ids)), dtype=torch.int).cuda()
-    for i in range(parallel_size*2):
-        tokens[i, :] = input_ids
-        if i % 2 != 0:
-            tokens[i, 1:-1] = vl_chat_processor.pad_id
-
-    inputs_embeds = mmgpt.language_model.get_input_embeddings()(tokens)
-
-    generated_tokens = torch.zeros((parallel_size, image_token_num_per_image), dtype=torch.int).cuda()
-
-    for i in range(image_token_num_per_image):
-        outputs = mmgpt.language_model.model(inputs_embeds=inputs_embeds, use_cache=True, past_key_values=outputs.past_key_values if i != 0 else None)
-        hidden_states = outputs.last_hidden_state
-        
-        logits = mmgpt.gen_head(hidden_states[:, -1, :])
-        logit_cond = logits[0::2, :]
-        logit_uncond = logits[1::2, :]
-        
-        logits = logit_uncond + cfg_weight * (logit_cond-logit_uncond)
-        probs = torch.softmax(logits / temperature, dim=-1)
-
-        next_token = torch.multinomial(probs, num_samples=1)
-        generated_tokens[:, i] = next_token.squeeze(dim=-1)
-
-        next_token = torch.cat([next_token.unsqueeze(dim=1), next_token.unsqueeze(dim=1)], dim=1).view(-1)
-        img_embeds = mmgpt.prepare_gen_img_embeds(next_token)
-        inputs_embeds = img_embeds.unsqueeze(dim=1)
-
-
-    dec = mmgpt.gen_vision_model.decode_code(generated_tokens.to(dtype=torch.int), shape=[parallel_size, 8, img_size//patch_size, img_size//patch_size])
-    dec = dec.to(torch.float32).cpu().numpy().transpose(0, 2, 3, 1)
-
-    dec = np.clip((dec + 1) / 2 * 255, 0, 255)
-
-    visual_img = np.zeros((parallel_size, img_size, img_size, 3), dtype=np.uint8)
-    visual_img[:, :, :] = dec
-
-    os.makedirs('generated_samples', exist_ok=True)
-    for i in range(parallel_size):
-        save_path = os.path.join('generated_samples', "img_{}.jpg".format(i))
-        PIL.Image.fromarray(visual_img[i]).save(save_path)
-
-
-generate(
-    vl_gpt,
-    vl_chat_processor,
-    prompt,
-)
+# 2. 拉取镜像并启动
+docker compose up -d
 ```
 
-### Gradio Demo
-We have deployed online demo in [Huggingface](https://huggingface.co/spaces/deepseek-ai/Janus-1.3B).
+默认会读取根目录下的 `.env`，并映射端口 `3000（前端）/5001（后端）`
 
+> 在 `docker-compose.yml` 中已通过注释提供加速镜像地址，可按需替换
 
-For the local gradio demo, you can run with the following command:
+## 📬 更多交流
 
-```
-pip install -e .[gradio]
+<div align="center">
+<img src="./static/image/QQ群.png" alt="QQ交流群" width="60%"/>
+</div>
 
-python demo/app.py
-```
+&nbsp;
 
-Have Fun!
+MiroFish团队长期招募全职/实习，如果你对多Agent应用感兴趣，欢迎投递简历至：**mirofish@shanda.com**
 
-### FastAPI Demo
-It's easy to run a FastAPI server to host an API server running the same functions as gradio.
+## 📄 致谢
 
-To start FastAPI server, run the following command:
+**MiroFish 得到了盛大集团的战略支持和孵化！**
 
-```
-python demo/fastapi_app.py
-```
+MiroFish 的仿真引擎由 **[OASIS](https://github.com/camel-ai/oasis)** 驱动，我们衷心感谢 CAMEL-AI 团队的开源贡献！
 
-To test the server, you can open another terminal and run:
+## 📈 项目统计
 
-```
-python demo/fastapi_client.py
-```
-</details>
-
-<details>
-<summary><h3>JanusFlow</h3></summary>
-    
-### Installation
-
-On the basis of `Python >= 3.8` environment, install the necessary dependencies by running the following command:
-
-```shell
-pip install -e .
-pip install diffusers[torch]
-```
-
-### 🤗 Huggingface Online Demo
-Check out the demo in [this link](https://huggingface.co/spaces/deepseek-ai/JanusFlow-1.3B).
-
-### Simple Inference Example
-
-#### Multimodal Understanding
-```python
-
-import torch
-from janus.janusflow.models import MultiModalityCausalLM, VLChatProcessor
-from janus.utils.io import load_pil_images
-
-# specify the path to the model
-model_path = "deepseek-ai/JanusFlow-1.3B"
-vl_chat_processor: VLChatProcessor = VLChatProcessor.from_pretrained(model_path)
-tokenizer = vl_chat_processor.tokenizer
-
-vl_gpt = MultiModalityCausalLM.from_pretrained(
-    model_path, trust_remote_code=True
-)
-vl_gpt = vl_gpt.to(torch.bfloat16).cuda().eval()
-
-conversation = [
-    {
-        "role": "User",
-        "content": "<image_placeholder>\nConvert the formula into latex code.",
-        "images": ["images/equation.png"],
-    },
-    {"role": "Assistant", "content": ""},
-]
-
-# load images and prepare for inputs
-pil_images = load_pil_images(conversation)
-prepare_inputs = vl_chat_processor(
-    conversations=conversation, images=pil_images, force_batchify=True
-).to(vl_gpt.device)
-
-# # run image encoder to get the image embeddings
-inputs_embeds = vl_gpt.prepare_inputs_embeds(**prepare_inputs)
-
-# # run the model to get the response
-outputs = vl_gpt.language_model.generate(
-    inputs_embeds=inputs_embeds,
-    attention_mask=prepare_inputs.attention_mask,
-    pad_token_id=tokenizer.eos_token_id,
-    bos_token_id=tokenizer.bos_token_id,
-    eos_token_id=tokenizer.eos_token_id,
-    max_new_tokens=512,
-    do_sample=False,
-    use_cache=True,
-)
-
-answer = tokenizer.decode(outputs[0].cpu().tolist(), skip_special_tokens=True)
-print(f"{prepare_inputs['sft_format'][0]}", answer)
-
-```
-
-#### Text-to-Image Generation
-```python
-import os
-import PIL.Image
-import torch
-import numpy as np
-from janus.janusflow.models import MultiModalityCausalLM, VLChatProcessor
-import torchvision
-
-
-# specify the path to the model
-model_path = "deepseek-ai/JanusFlow-1.3B"
-vl_chat_processor: VLChatProcessor = VLChatProcessor.from_pretrained(model_path)
-tokenizer = vl_chat_processor.tokenizer
-
-vl_gpt = MultiModalityCausalLM.from_pretrained(
-    model_path, trust_remote_code=True
-)
-vl_gpt = vl_gpt.to(torch.bfloat16).cuda().eval()
-
-from diffusers.models import AutoencoderKL
-# remember to use bfloat16 dtype, this vae doesn't work with fp16
-vae = AutoencoderKL.from_pretrained("stabilityai/sdxl-vae")
-vae = vae.to(torch.bfloat16).cuda().eval()
-
-conversation = [
-    {
-        "role": "User",
-        "content": "A stunning princess from kabul in red, white traditional clothing, blue eyes, brown hair",
-    },
-    {"role": "Assistant", "content": ""},
-]
-
-sft_format = vl_chat_processor.apply_sft_template_for_multi_turn_prompts(
-    conversations=conversation,
-    sft_format=vl_chat_processor.sft_format,
-    system_prompt="",
-)
-prompt = sft_format + vl_chat_processor.image_gen_tag
-
-
-@torch.inference_mode()
-def generate(
-    mmgpt: MultiModalityCausalLM,
-    vl_chat_processor: VLChatProcessor,
-    prompt: str,
-    cfg_weight: float = 5.0,
-    num_inference_steps: int = 30,
-    batchsize: int = 5
-):
-    input_ids = vl_chat_processor.tokenizer.encode(prompt)
-    input_ids = torch.LongTensor(input_ids)
-    
-    tokens = torch.stack([input_ids] * 2 * batchsize).cuda()
-    tokens[batchsize:, 1:] = vl_chat_processor.pad_id
-    inputs_embeds = vl_gpt.language_model.get_input_embeddings()(tokens)
-
-    # we remove the last <bog> token and replace it with t_emb later
-    inputs_embeds = inputs_embeds[:, :-1, :] 
-    
-    # generate with rectified flow ode
-    # step 1: encode with vision_gen_enc
-    z = torch.randn((batchsize, 4, 48, 48), dtype=torch.bfloat16).cuda()
-    
-    dt = 1.0 / num_inference_steps
-    dt = torch.zeros_like(z).cuda().to(torch.bfloat16) + dt
-    
-    # step 2: run ode
-    attention_mask = torch.ones((2*batchsize, inputs_embeds.shape[1]+577)).to(vl_gpt.device)
-    attention_mask[batchsize:, 1:inputs_embeds.shape[1]] = 0
-    attention_mask = attention_mask.int()
-    for step in range(num_inference_steps):
-        # prepare inputs for the llm
-        z_input = torch.cat([z, z], dim=0) # for cfg
-        t = step / num_inference_steps * 1000.
-        t = torch.tensor([t] * z_input.shape[0]).to(dt)
-        z_enc = vl_gpt.vision_gen_enc_model(z_input, t)
-        z_emb, t_emb, hs = z_enc[0], z_enc[1], z_enc[2]
-        z_emb = z_emb.view(z_emb.shape[0], z_emb.shape[1], -1).permute(0, 2, 1)
-        z_emb = vl_gpt.vision_gen_enc_aligner(z_emb)
-        llm_emb = torch.cat([inputs_embeds, t_emb.unsqueeze(1), z_emb], dim=1)
-
-        # input to the llm
-        # we apply attention mask for CFG: 1 for tokens that are not masked, 0 for tokens that are masked.
-        if step == 0:
-            outputs = vl_gpt.language_model.model(inputs_embeds=llm_emb, 
-                                             use_cache=True, 
-                                             attention_mask=attention_mask,
-                                             past_key_values=None)
-            past_key_values = []
-            for kv_cache in past_key_values:
-                k, v = kv_cache[0], kv_cache[1]
-                past_key_values.append((k[:, :, :inputs_embeds.shape[1], :], v[:, :, :inputs_embeds.shape[1], :]))
-            past_key_values = tuple(past_key_values)
-        else:
-            outputs = vl_gpt.language_model.model(inputs_embeds=llm_emb, 
-                                             use_cache=True, 
-                                             attention_mask=attention_mask,
-                                             past_key_values=past_key_values)
-        hidden_states = outputs.last_hidden_state
-        
-        # transform hidden_states back to v
-        hidden_states = vl_gpt.vision_gen_dec_aligner(vl_gpt.vision_gen_dec_aligner_norm(hidden_states[:, -576:, :]))
-        hidden_states = hidden_states.reshape(z_emb.shape[0], 24, 24, 768).permute(0, 3, 1, 2)
-        v = vl_gpt.vision_gen_dec_model(hidden_states, hs, t_emb)
-        v_cond, v_uncond = torch.chunk(v, 2)
-        v = cfg_weight * v_cond - (cfg_weight-1.) * v_uncond
-        z = z + dt * v
-        
-    # step 3: decode with vision_gen_dec and sdxl vae
-    decoded_image = vae.decode(z / vae.config.scaling_factor).sample
-    
-    os.makedirs('generated_samples', exist_ok=True)
-    save_path = os.path.join('generated_samples', "img.jpg")
-    torchvision.utils.save_image(decoded_image.clip_(-1.0, 1.0)*0.5+0.5, save_path)
-
-generate(
-    vl_gpt,
-    vl_chat_processor,
-    prompt,
-    cfg_weight=2.0,
-    num_inference_steps=30,
-    batchsize=5
-)
-```
-
-### Gradio Demo
-For the local gradio demo, you can run with the following command:
-
-```
-pip install -e .[gradio]
-
-python demo/app_janusflow.py
-```
-
-Have Fun!
-    
-</details>
-
-## 4. License
-
-This code repository is licensed under [the MIT License](https://github.com/deepseek-ai/DeepSeek-LLM/blob/HEAD/LICENSE-CODE). The use of Janus models is subject to [DeepSeek Model License](https://github.com/deepseek-ai/DeepSeek-LLM/blob/HEAD/LICENSE-MODEL).
-
-## 5. Citation
-
-```bibtex
-@misc{chen2025januspro,
-      title={Janus-Pro: Unified Multimodal Understanding and Generation with Data and Model Scaling}, 
-      author={Xiaokang Chen and Zhiyu Wu and Xingchao Liu and Zizheng Pan and Wen Liu and Zhenda Xie and Xingkai Yu and Chong Ruan},
-      year={2025},
-}
-
-@article{wu2024janus,
-  title={Janus: Decoupling visual encoding for unified multimodal understanding and generation},
-  author={Wu, Chengyue and Chen, Xiaokang and Wu, Zhiyu and Ma, Yiyang and Liu, Xingchao and Pan, Zizheng and Liu, Wen and Xie, Zhenda and Yu, Xingkai and Ruan, Chong and others},
-  journal={arXiv preprint arXiv:2410.13848},
-  year={2024}
-}
-
-@misc{ma2024janusflow,
-      title={JanusFlow: Harmonizing Autoregression and Rectified Flow for Unified Multimodal Understanding and Generation}, 
-      author={Yiyang Ma and Xingchao Liu and Xiaokang Chen and Wen Liu and Chengyue Wu and Zhiyu Wu and Zizheng Pan and Zhenda Xie and Haowei Zhang and Xingkai yu and Liang Zhao and Yisong Wang and Jiaying Liu and Chong Ruan},
-      journal={arXiv preprint arXiv:2411.07975},
-      year={2024}
-}
-```
-
-## 6. Contact
-
-If you have any questions, please raise an issue or contact us at [service@deepseek.com](mailto:service@deepseek.com).
+<a href="https://www.star-history.com/#666ghj/MiroFish&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=666ghj/MiroFish&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=666ghj/MiroFish&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=666ghj/MiroFish&type=date&legend=top-left" />
+ </picture>
+</a>
